@@ -1,0 +1,6 @@
+Short line
+This is a very long line with more than twenty characters
+Another short one
+I DEFINITELY didn't ask AI to generate the inputs, cause I'm lazy.......
+12345678901234567890
+123456789012345678901
